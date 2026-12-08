@@ -1,0 +1,160 @@
+{
+  "version": "lume-1.0",
+  "source": "Canonical Python build_checklist outputs (deterministic, bundled for reproducibility)",
+  "policies": [
+    {
+      "id": "LUME-01",
+      "task_id": "kit",
+      "task": "Preparar o kit de boas-vindas",
+      "owner": "RH",
+      "days": -2,
+      "role": "todas",
+      "requires": []
+    },
+    {
+      "id": "LUME-02",
+      "task_id": "ambiente",
+      "task": "Preparar o ambiente de treinamento",
+      "owner": "TI",
+      "days": -2,
+      "role": "todas",
+      "requires": []
+    },
+    {
+      "id": "LUME-03",
+      "task_id": "acolhimento",
+      "task": "Realizar a sessão de acolhimento",
+      "owner": "RH",
+      "days": 0,
+      "role": "todas",
+      "requires": [
+        "kit"
+      ]
+    },
+    {
+      "id": "LUME-04",
+      "task_id": "laboratorio",
+      "task": "Apresentar o laboratório fictício de dados",
+      "owner": "Liderança",
+      "days": 1,
+      "role": "dados",
+      "requires": [
+        "ambiente"
+      ]
+    },
+    {
+      "id": "LUME-05",
+      "task_id": "dupla",
+      "task": "Apresentar a dupla de acompanhamento",
+      "owner": "Liderança",
+      "days": 2,
+      "role": "atendimento",
+      "requires": [
+        "acolhimento"
+      ]
+    },
+    {
+      "id": "LUME-EX",
+      "task_id": "ambiente",
+      "task": "Preparar o ambiente de treinamento",
+      "owner": "TI",
+      "days": 1,
+      "role": "todas",
+      "requires": []
+    }
+  ],
+  "scenarios": {
+    "completo": {
+      "request": {
+        "funcao": "dados",
+        "inicio": "2027-01-11"
+      },
+      "result": {
+        "versao_politicas": "lume-1.0",
+        "checklist": [
+          {
+            "task_id": "kit",
+            "tarefa": "Preparar o kit de boas-vindas",
+            "responsavel": "RH",
+            "prazo": "2027-01-09",
+            "depende_de": [],
+            "politicas": [
+              "LUME-01"
+            ]
+          },
+          {
+            "task_id": "ambiente",
+            "tarefa": "Preparar o ambiente de treinamento",
+            "responsavel": "TI",
+            "prazo": "2027-01-09",
+            "depende_de": [],
+            "politicas": [
+              "LUME-02"
+            ]
+          },
+          {
+            "task_id": "acolhimento",
+            "tarefa": "Realizar a sessão de acolhimento",
+            "responsavel": "RH",
+            "prazo": "2027-01-11",
+            "depende_de": [
+              "kit"
+            ],
+            "politicas": [
+              "LUME-03"
+            ]
+          },
+          {
+            "task_id": "laboratorio",
+            "tarefa": "Apresentar o laboratório fictício de dados",
+            "responsavel": "Liderança",
+            "prazo": "2027-01-12",
+            "depende_de": [
+              "ambiente"
+            ],
+            "politicas": [
+              "LUME-04"
+            ]
+          }
+        ],
+        "status": "aguardando_aprovacao_humana",
+        "funcao": "dados",
+        "inicio": "2027-01-11",
+        "modo": "demo"
+      }
+    },
+    "incompleto": {
+      "request": {
+        "funcao": "atendimento"
+      },
+      "result": {
+        "versao_politicas": "lume-1.0",
+        "checklist": [],
+        "status": "esclarecimento_necessario",
+        "perguntas": [
+          "Qual é a data fictícia de início no formato AAAA-MM-DD?"
+        ]
+      }
+    },
+    "conflito": {
+      "request": {
+        "funcao": "dados",
+        "inicio": "2027-01-11"
+      },
+      "result": {
+        "versao_politicas": "lume-1.0",
+        "checklist": [],
+        "status": "conflito_de_politicas",
+        "conflitos": [
+          {
+            "task_id": "ambiente",
+            "politicas": [
+              "LUME-02",
+              "LUME-EX"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
