@@ -59,9 +59,7 @@ The authoritative Python policy definitions remain in [`onboarding.py`](../onboa
 
 ## Deployment / Implantação
 
-The site is static. GitHub Pages should use `main` / `(root)`, and open `https://gsasr.github.io/hr-onboarding-agent/`. The repository maintainer must enable Pages under **Settings → Pages → Deploy from a branch → main / (root)** if the Pages service is not already configured; the GitHub content connector cannot change repository Pages settings.
-
-O site é estático. Caso Pages ainda não esteja habilitado, é necessária a configuração gratuita acima. Não afirmamos que a URL está publicada até verificá-la externamente.
+GitHub Pages serves the [public demo](https://gsasr.github.io/hr-onboarding-agent/) over HTTPS from the root of `main`. / O GitHub Pages serve a [demonstração pública](https://gsasr.github.io/hr-onboarding-agent/) por HTTPS a partir da raiz de `main`.
 
 ## Tests / Testes
 
@@ -70,4 +68,4 @@ python -m unittest -v             # Python contract; CrewAI integration runs onl
 node --test tests/web.test.cjs     # Cross-runtime golden parity and fail-closed scenarios
 ```
 
-For automated browser smoke tests, see `tests/browser_smoke.py` (requires Playwright installed locally; optional). / Para verificação visual, utilize os testes Playwright opcionais.
+The [GitHub Actions workflow](../.github/workflows/web-tests.yml) can run the public browser checks on demand. The same Playwright script accepts `--url` and `--evidence` for local verification. / O workflow permite verificar a versão publicada sob demanda. O script Playwright também aceita `--url` e `--evidence` para verificação local.
