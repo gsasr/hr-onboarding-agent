@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#101c30" />
+  <meta name="description" content="Estação Lume — laboratório de onboarding em RH com regras fictícias e validação humana. Uma demonstração interativa de IA aplicada e governança." />
+  <title>Onboarding Lab | Applied AI for HR</title>
+  <link rel="stylesheet" href="web/styles.css" />
+  <script defer src="web/app.js"></script>
+</head>
+<body>
+  <a href="#workspace" class="skip-link">Pular para demonstração</a>
+  <header class="topbar"><div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="Applied AI Portfolio, início"><span class="brand-mark" aria-hidden="true">G<span>·</span></span><span>APPLIED AI <small>PORTFOLIO</small></span></a>
+    <nav aria-label="Navegação"><a href="#workspace">Laboratório</a><a href="#arquitetura">Arquitetura</a><a class="nav-git" href="https://github.com/gsasr/hr-onboarding-agent" rel="noopener noreferrer" target="_blank">Código ↗</a></nav>
+  </div></header>
+  <main id="top">
+    <section class="hero wrap"><div class="hero-copy">
+      <p class="eyebrow"><span class="status-dot"></span> BUSINESS CASE 01 <span class="eyebrow-rule">/</span> PEOPLE OPERATIONS</p>
+      <h1>Do primeiro dia à <em>decisão responsável.</em></h1>
+      <p class="hero-desc">Explore como um fluxo de onboarding transforma políticas fictícias em um plano auditável — com prazos, dependências, fontes e decisões reservadas às pessoas.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#workspace">Executar demonstração <span>↗</span></a><a class="btn btn-secondary" href="#arquitetura">Ver como funciona <span>↘</span></a></div>
+      <p class="mode-note"><span class="mode-dot"></span> Simulação determinística real no navegador <span class="note-divider">·</span> Sem API, cadastro ou dados pessoais</p>
+    </div><div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div><div class="art-node node-a"><span>01</span> INTENT</div><div class="art-node node-b"><span>02</span> POLICY</div><div class="art-node node-c"><span>03</span> REVIEW</div><div class="art-center">H<span>↗</span></div><div class="art-label">HUMAN IN CONTROL</div></div></section>
+    <section class="metrics wrap" aria-label="Resumo da aplicação"><div class="metric"><strong>03</strong><span>Cenários interativos</span></div><div class="metric"><strong>06</strong><span>Políticas fictícias versionadas</span></div><div class="metric"><strong>100%</strong><span>Revisão humana antes de agir</span></div><div class="metric"><strong>R$ 0</strong><span>Para executar a demo</span></div></section>
+    <section class="work-section" id="workspace"><div class="wrap"><div class="section-heading"><p class="eyebrow">EXPLORE O FLUXO / 01</p><h2>Laboratório de decisões</h2><p>Escolha uma situação. O processamento ocorre agora, no seu navegador — não é vídeo, nem resposta de modelo de IA.</p></div>
+      <div class="workspace-grid"><aside class="control-panel"><div class="panel-head"><span class="panel-index">01 / CONFIGURAR</span><span class="online-indicator">● OFFLINE-READY</span></div><h3>Selecione um cenário</h3><div class="scenario-options" role="group" aria-label="Cenários de onboarding">
+        <button class="scenario-card is-selected" type="button" data-scenario="completo" aria-pressed="true"><span class="scenario-icon">✓</span><span class="scenario-main"><strong>Fluxo completo</strong><small>Pedido válido · Checklist pronto para revisão</small></span><span class="scenario-arrow">↗</span></button>
+        <button class="scenario-card" type="button" data-scenario="incompleto" aria-pressed="false"><span class="scenario-icon">?</span><span class="scenario-main"><strong>Dados ausentes</strong><small>Informação obrigatória não informada</small></span><span class="scenario-arrow">↗</span></button>
+        <button class="scenario-card" type="button" data-scenario="conflito" aria-pressed="false"><span class="scenario-icon">!</span><span class="scenario-main"><strong>Conflito de políticas</strong><small>Duas regras incompatíveis para uma tarefa</small></span><span class="scenario-arrow">↗</span></button></div>
+        <div class="request-box"><div class="box-heading">SOLICITAÇÃO FICTÍCIA <span>INPUT</span></div><dl><div><dt>Empresa</dt><dd>Estação Lume <small>FICTÍCIA</small></dd></div><div><dt>Função</dt><dd id="request-role">Dados</dd></div><div><dt>Início</dt><dd id="request-start">11 jan. 2027</dd></div><div><dt>Políticas</dt><dd id="request-policy">lume-1.0</dd></div></dl></div>
+        <button class="btn btn-run" type="button" id="run-btn">Executar cenário <span>→</span></button><p class="control-foot">Não processamos dados enviados por visitantes. Os três casos são integralmente fictícios.</p>
+      </aside><div class="output-panel" aria-live="polite"><div class="panel-head"><span class="panel-index">02 / PROCESSAMENTO</span><span class="execution-tag" id="execution-tag">AGUARDANDO EXECUÇÃO</span></div><div class="output-head"><div><p class="output-kicker">RESULTADO DO CENÁRIO</p><h3 id="result-title">Pronto para começar</h3><p id="result-summary">Selecione um cenário e execute para acompanhar as verificações.</p></div><span id="result-symbol" class="result-symbol">↗</span></div>
+        <div class="stepper" id="stepper" aria-label="Etapas do processamento"><div class="step" data-step="0"><span class="step-no">01</span><span>Validar entrada</span><small>Campos obrigatórios</small></div><div class="step" data-step="1"><span class="step-no">02</span><span>Conferir políticas</span><small>Aplicabilidade e conflito</small></div><div class="step" data-step="2"><span class="step-no">03</span><span>Organizar tarefas</span><small>Prazos e dependências</small></div><div class="step" data-step="3"><span class="step-no">04</span><span>Revisão humana</span><small>Gate obrigatório</small></div></div>
+        <div id="results" class="results" aria-label="Resultado detalhado"><div class="empty-state"><span>◇</span><strong>Um fluxo transparente, do início ao fim.</strong><p>Execute um dos três cenários para ver o que as regras realmente produzem.</p></div></div>
+        <div class="output-footer"><span id="execution-meta">MODO: DETERMINÍSTICO / CLIENT-SIDE</span><button type="button" id="export-btn" class="export-btn" disabled>↓ Exportar JSON</button></div>
+      </div></div>
+    </div></section>
+    <section class="architecture wrap" id="arquitetura"><div class="section-heading"><p class="eyebrow">UNDER THE HOOD / 02</p><h2>O que é execução real — e o que não é.</h2><p>Governança começa pela transparência: código de decisão determinístico e agentes CrewAI não são a mesma coisa.</p></div><div class="architecture-grid"><article class="architecture-card"><span class="arch-index">A / ESTA DEMO</span><div class="arch-icon">⌘</div><h3>Simulação determinística</h3><p>Regras de validação e seleção são executadas pelo JavaScript local com entradas fictícias. A aplicação mostra o resultado calculado — sem chamada a IA nem a servidores.</p><span class="arch-pill">EXECUÇÃO LOCAL AO VIVO</span></article><article class="architecture-card"><span class="arch-index">B / CÓDIGO PYTHON</span><div class="arch-icon">◇</div><h3>Fluxo opcional CrewAI</h3><p>O projeto original inclui dois agentes — coordenador e revisor — para propor uma ordem. O Python valida novamente a saída. Esta interface não invoca os agentes.</p><span class="arch-pill arch-pill-secondary">REQUER AMBIENTE PRÓPRIO</span></article><article class="architecture-card"><span class="arch-index">C / GOVERNANÇA</span><div class="arch-icon">◎</div><h3>Pessoa no comando</h3><p>A conclusão do fluxo nunca autoriza tarefas automaticamente. Falhas de entrada e regras conflitantes exigem esclarecimento; checklists completos exigem aprovação humana.</p><span class="arch-pill arch-pill-secondary">APROVAÇÃO NÃO AUTOMATIZADA</span></article></div><div class="architecture-link"><a href="https://github.com/gsasr/hr-onboarding-agent/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Ver diagrama de arquitetura e testes ↗</a><a href="https://github.com/gsasr/hr-onboarding-agent" target="_blank" rel="noopener noreferrer">Explorar o código-fonte ↗</a></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-grid"><div><strong>Gabriel Santa Rosa <span> / Applied AI Portfolio</span></strong><p>Executive insight. Applied intelligence. Human accountability.</p></div><div><a href="https://github.com/gsasr" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/gabrielsantarosa/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><p>Projeto independente. Não é produto, metodologia nem ativo da ValoraLab.</p></div></div></footer>
+</body>
+</html>
