@@ -4,9 +4,7 @@
 
 **[🇧🇷 Português](#português) · [🇺🇸 English](#english)**
 
-**[🌐 Interactive demo / Demonstração interativa (requires GitHub Pages activation)](https://gsasr.github.io/hr-onboarding-agent/)** · [Architecture / Arquitetura](docs/ARCHITECTURE.md) · [Source code / Código](onboarding.py)
-
-> **Publication status:** The GitHub Pages URL above is the planned public URL, **not a verified live deployment**. Until Pages is enabled, download this repository and open `index.html` in a browser. / **Status de publicação:** o endereço do Pages ainda depende da ativação do serviço; não é uma implantação pública verificada. Para pré-visualizar, abra `index.html` localmente.
+**[🌐 Interactive demo / Demonstração interativa](https://gsasr.github.io/hr-onboarding-agent/)** · [Architecture / Arquitetura](docs/ARCHITECTURE.md) · [Source code / Código](onboarding.py)
 
 > **Honest execution disclosure / Transparência:** The public web demo **runs deterministic JavaScript rules in your browser**; it does **not** run CrewAI or call an LLM. The original Python CLI retains an **optional real CrewAI path** requiring an independently configured model and potentially paid API calls. **No paid service is required to explore the demo.** / A demo pública **executa regras determinísticas em JavaScript**; **não** executa o CrewAI nem um LLM. A CLI Python preserva o fluxo CrewAI real opcional, que requer configuração independente de modelo e pode gerar custos.
 
@@ -14,7 +12,7 @@ The [pre-generated JSON results](docs/demo-contract.json) serve as test referenc
 
 ![Real screenshot of the onboarding web application](assets/screenshots/desktop-complete.jpg)
 
-[▶ Watch the short real browser recording / Ver gravação real](assets/demo-short.mp4) · [Desktop: missing information](assets/screenshots/desktop-incomplete.jpg) · [Desktop: policy conflict](assets/screenshots/desktop-conflict.jpg) · [Mobile](assets/screenshots/mobile-complete.jpg)
+[▶ Watch the short browser recording / Ver gravação da demo](https://gsasr.github.io/hr-onboarding-agent/assets/demo-short.mp4) · [Desktop: missing information](assets/screenshots/desktop-incomplete.jpg) · [Desktop: policy conflict](assets/screenshots/desktop-conflict.jpg) · [Mobile](assets/screenshots/mobile-complete.jpg)
 
 ---
 
@@ -27,7 +25,7 @@ Uma experiência de onboarding exige transformar orientações em tarefas, respo
 
 ### Experimente sem instalar nada
 
-**[Abrir o laboratório interativo — após publicação no Pages](https://gsasr.github.io/hr-onboarding-agent/)** — sem conta, chave, cookies, serviços externos ou backend. O site executa os cálculos no navegador.
+**[Abrir o laboratório interativo](https://gsasr.github.io/hr-onboarding-agent/)** — sem conta, chave, cookies, serviços externos ou backend. O site executa os cálculos no navegador.
 
 | Cenário | Entrada fictícia | O que acontece |
 | --- | --- | --- |
@@ -76,7 +74,7 @@ Onboarding depends on turning policies into accountable tasks, deadlines, depend
 
 ### Try it instantly
 
-**[Launch the interactive demo — after GitHub Pages is enabled](https://gsasr.github.io/hr-onboarding-agent/)** — no installation, signup, API key, network backend, or tracking. All three scenarios run locally as deterministic JavaScript. You can export actual computed JSON.
+**[Launch the interactive demo](https://gsasr.github.io/hr-onboarding-agent/)** — no installation, signup, API key, network backend, or tracking. All three scenarios run locally as deterministic JavaScript. You can export actual computed JSON.
 
 | Scenario | Fictional input | Observed behavior |
 | --- | --- | --- |
