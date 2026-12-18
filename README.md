@@ -35,6 +35,10 @@ Uma experiência de onboarding exige transformar orientações em tarefas, respo
 
 O navegador mostra as etapas reais de validação: **entrada → políticas → dependências → revisão humana**. A animação é apenas feedback visual, não uma chamada fictícia a IA. É possível **exportar JSON** do resultado. Os exemplos são sintéticos.
 
+### API local de onboarding
+
+A [API FastAPI](api/README.md) reutiliza o núcleo Python, persiste pedidos e decisões no SQLite e permite validar aprovação humana e reenvios concorrentes com Docker.
+
 ### Executar o núcleo Python
 
 Python 3.12, sem dependências externas nem API no modo `--demo`:
@@ -83,6 +87,10 @@ Onboarding depends on turning policies into accountable tasks, deadlines, depend
 | **Conflict** | Two incompatible environment deadlines | Shows `LUME-02` vs `LUME-EX` and stops for policy resolution. |
 
 The interface displays validation stages and governance checkpoints. The progression animation describes deterministic processing; **it is not an LLM inference**.
+
+### Local onboarding API
+
+The [FastAPI lab](api/README.md) reuses the Python core, stores requests and decisions in SQLite, and demonstrates human approval and safe retries with Docker.
 
 ### Python & genuine CrewAI integration
 

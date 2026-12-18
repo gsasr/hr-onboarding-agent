@@ -1,0 +1,8 @@
+*
+!onboarding.py
+!api/
+!api/**
+api/.venv
+api/.env
+api/data
+api/**/__pycache__
